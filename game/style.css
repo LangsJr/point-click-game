@@ -1,0 +1,32 @@
+/* Lampkeeper's Last Light — the page around the canvas. The game itself is
+   painted on the canvas; this only centres it and keeps it readable. */
+html, body {
+  margin: 0;
+  height: 100%;
+  overflow: hidden;
+  background: #14101e;
+}
+#stage {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+#game {
+  width: min(1280px, 100vw);
+  aspect-ratio: 16 / 9;
+  display: block;
+  touch-action: none;
+  background: #2e2839;
+}
+/* Read aloud, never shown: the status line screen readers announce. */
+#status {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
